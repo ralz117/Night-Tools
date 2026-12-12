@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<title>NightLoot – Jual Beli Akun Free Fire & Mobile Legends</title>
+<meta name="claude:search" content="NightLoot adalah marketplace jual beli akun game Free Fire dan Mobile Legends. Penjual memasang akun dengan harga, spesifikasi, hingga 5 foto dan nomor kontak; pembeli menelusuri, memberi rating bintang, dan melaporkan penipuan. Tampilan gelap bernuansa malam dengan aksen emas.">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Unbounded:wght@600;800&family=Plus+Jakarta+Sans:wght@400;500;700&display=swap">
+<style>
+:root{--bg:#12102a;--panel:#1c1941;--panel2:#262257;--ink:#efecff;--mute:#a49fd0;--gold:#ffc857;--ff:#ff8a3d;--ml:#4da3ff;--bad:#ff5c7a;--ok:#4be3a3;--line:#34307a;
+box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:dark){:root{color-scheme:dark}}
+html{scroll-padding-top:env(safe-area-inset-top,0px)}
+*{box-sizing:border-box}
+body{margin:0;background:radial-gradient(1000px 500px at 80% -10%,#3a2f86 0,transparent 60%),var(--bg);color:var(--ink);font:400 15px/1.55 'Plus Jakarta Sans',system-ui,sans-serif;min-height:100vh}
+h1,h2,h3,.logo{font-family:'Unbounded','Plus Jakarta Sans',sans-serif;margin:0}
+button,input,select,textarea{font:inherit;color:inherit}
+.wrap{max-width:1080px;margin:0 auto;padding:0 18px}
+header{display:flex;align-items:center;justify-content:space-between;padding:16px 0;gap:10px;flex-wrap:wrap}
+.logo{font-weight:800;font-size:20px;letter-spacing:-.5px}.logo span{color:var(--gold)}
+.btn{background:var(--gold);color:#241a00;border:0;border-radius:12px;padding:10px 18px;font-weight:700;cursor:pointer}
+.btn:hover{filter:brightness(1.08)}.btn.ghost{background:transparent;color:var(--ink);border:1px solid var(--line)}
+.btn.bad{background:var(--bad);color:#fff}.btn.sm{padding:6px 12px;font-size:13px}
+:focus-visible{outline:2px solid var(--gold);outline-offset:2px}
+.hero{padding:36px 0 22px}
+.hero h1{font-size:clamp(28px,6vw,52px);line-height:1.08;max-width:14em}
+.hero p{color:var(--mute);max-width:34em;margin:14px 0 20px}
+.moon{display:inline-block;width:.8em;height:.8em;border-radius:50%;background:var(--gold);box-shadow:inset -.25em -.1em 0 0 var(--bg);vertical-align:-.05em;margin-right:.15em}
+.bar{display:flex;gap:10px;flex-wrap:wrap;margin:10px 0 22px}
+.bar input[type=search]{flex:1;min-width:180px}
+input,select,textarea{background:var(--panel);border:1px solid var(--line);border-radius:10px;padding:10px 12px;width:100%}
+.chip{border:1px solid var(--line);background:var(--panel);border-radius:99px;padding:8px 16px;cursor:pointer;font-weight:500}
+.chip.on{background:var(--ink);color:#1a1640;border-color:var(--ink)}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(235px,1fr));gap:16px;padding-bottom:40px}
+.card{background:var(--panel);border:1px solid var(--line);border-radius:18px;overflow:hidden;cursor:pointer;text-align:left;padding:0;display:flex;flex-direction:column}
+.card:hover{border-color:var(--gold)}
+.ph{aspect-ratio:4/3;background:var(--panel2) center/cover;display:grid;place-items:center;font:800 40px 'Unbounded';color:#ffffff55;position:relative}
+.tag{position:absolute;top:10px;left:10px;font-size:12px;font-weight:700;padding:3px 10px;border-radius:99px;color:#101030}
+.tag.FF{background:var(--ff)}.tag.ML{background:var(--ml)}
+.cb{padding:12px 14px 14px;display:flex;flex-direction:column;gap:4px}
+.price{font:800 17px 'Unbounded';color:var(--gold)}
+.stars{color:var(--gold);letter-spacing:2px}.dim{color:var(--mute);font-size:13px}
+.empty{grid-column:1/-1;text-align:center;padding:50px 20px;border:1px dashed var(--line);border-radius:18px;color:var(--mute)}
+.empty b{display:block;color:var(--ink);font:600 18px 'Unbounded';margin-bottom:8px}
+.modal{position:fixed;inset:0;background:#080716cc;display:none;align-items:flex-start;justify-content:center;overflow:auto;padding:24px 12px;z-index:20}
+.modal.open{display:flex}
+.sheet{background:var(--bg);border:1px solid var(--line);border-radius:20px;padding:22px;width:100%;max-width:640px;position:relative}
+.x{position:absolute;right:14px;top:12px;background:none;border:0;font-size:26px;cursor:pointer;color:var(--mute)}
+label{display:block;font-weight:700;margin:12px 0 4px;font-size:14px}
+.row{display:grid;grid-template-columns:1fr 1fr;gap:12px}@media(max-width:520px){.row{grid-template-columns:1fr}}
+.main{width:100%;aspect-ratio:4/3;border-radius:14px;background:var(--panel2) center/contain no-repeat;margin:12px 0 8px}
+.th{display:flex;gap:8px;overflow-x:auto}.th button{width:70px;height:56px;flex:none;border-radius:8px;border:2px solid transparent;background:var(--panel2) center/cover;cursor:pointer;padding:0}
+.th button.on{border-color:var(--gold)}
+.box{background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:14px;margin-top:14px}
+.starin button{background:none;border:0;font-size:28px;color:var(--line);cursor:pointer;padding:0 2px}.starin button.on{color:var(--gold)}
+.note{font-size:13px;color:var(--mute);margin-top:6px}
+.rv{border-top:1px solid var(--line);padding:8px 0}
+.toast{position:fixed;left:50%;bottom:calc(20px + env(safe-area-inset-bottom,0px));transform:translateX(-50%);background:var(--ink);color:#1a1640;padding:10px 18px;border-radius:12px;font-weight:700;z-index:40;display:none}
+footer{border-top:1px solid var(--line);padding:22px 0 30px;color:var(--mute);text-align:center;font-size:14px}footer b{color:var(--gold)}
+.hero-in{display:flex;gap:10px;flex-wrap:wrap}
+</style>
+</head>
+<body>
+<div class="wrap">
+<header>
+  <div class="logo"><span class="moon"></span>Night<span>Loot</span></div>
+  <div class="hero-in"><button class="btn ghost" id="adminBtn" hidden>Laporan</button><button class="btn" id="sellBtn">Jual akun</button></div>
+</header>
+<section class="hero">
+  <h1>Akun game incaranmu muncul setelah gelap.</h1>
+  <p>Marketplace akun Free Fire dan Mobile Legends. Jual akun atau skin kamu, atau cari yang cocok. Penjual dinilai bintang oleh pembeli, dan penipu langsung di-ban.</p>
+  <button class="btn" id="sellBtn2">Pasang akun sekarang</button>
+</section>
+<div class="bar">
+  <input type="search" id="q" placeholder="Cari akun, skin, rank…" aria-label="Cari">
+  <button class="chip on" data-g="">Semua</button><button class="chip" data-g="FF">Free Fire</button><button class="chip" data-g="ML">Mobile Legends</button>
+</div>
+<div class="grid" id="grid"><div class="empty">Memuat…</div></div>
+</div>
+<footer>NightLoot · Dibuat oleh <b>Xyraa</b><br><span class="dim">Transaksi dilakukan langsung antara pembeli dan penjual. Hati-hati, jangan transfer sebelum yakin.</span></footer>
+
+<div class="modal" id="mSell"><div class="sheet"><button class="x" data-close aria-label="Tutup">×</button>
+<h2 style="font-size:20px">Jual akun</h2>
+<div id="sellBody">
+<div class="row"><div><label>Game</label><select id="fGame"><option value="FF">Free Fire</option><option value="ML">Mobile Legends</option></select></div>
+<div><label>Harga (Rp)</label><input id="fPrice" type="number" min="1000" placeholder="150000"></div></div>
+<label>Judul</label><input id="fTitle" maxlength="70" placeholder="Contoh: Akun FF Sultan, Bundle Cobra">
+<label>Spesifikasi akun</label><textarea id="fSpec" rows="5" maxlength="900" placeholder="Level, rank, jumlah skin, hero/karakter, login via apa, dll."></textarea>
+<div class="row"><div><label>Email penjual</label><input id="fMail" type="email" placeholder="kamu@email.com"></div>
+<div><label>Nomor WhatsApp penjual</label><input id="fPhone" type="tel" placeholder="08123456789"></div></div>
+<label>Foto akun (1–5)</label><input id="fPics" type="file" accept="image/*" multiple>
+<div class="note">Foto pertama jadi sampul. Foto lainnya tampil di halaman detail.</div>
+<p><button class="btn" id="fSubmit">Pasang akun</button></p>
+</div></div></div>
+
+<div class="modal" id="mDet"><div class="sheet"><button class="x" data-close aria-label="Tutup">×</button><div id="det"></div></div></div>
+<div class="modal" id="mAdm"><div class="sheet"><button class="x" data-close aria-label="Tutup">×</button><h2 style="font-size:20px">Laporan penipuan</h2><div id="adm"></div></div></div>
+<div class="toast" id="toast"></div>
+
+<script>
+const $=s=>document.querySelector(s);
+const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const key=e=>String(e||'').toLowerCase().replace(/[^a-z0-9]/g,'_');
+const rp=n=>'Rp'+Number(n).toLocaleString('id-ID');
+const GN={FF:'Free Fire',ML:'Mobile Legends'};
+let db=null,assets=null,me=null,owner=false,L=[],R=[],bans=new Set(),game='',cur=null;
+function toast(t){const e=$('#toast');e.textContent=t;e.style.display='block';clearTimeout(toast.t);toast.t=setTimeout(()=>e.style.display='none',2600)}
+const open=id=>$(id).classList.add('open');
+document.querySelectorAll('[data-close]').forEach(b=>b.onclick=()=>b.closest('.modal').classList.remove('open'));
+function ratingOf(sk){const r=R.filter(x=>x.sellerKey===sk);return{n:r.length,avg:r.length?r.reduce((a,b)=>a+b.stars,0)/r.length:0}}
+const starStr=a=>'★'.repeat(Math.round(a))+'☆'.repeat(5-Math.round(a));
+function render(){
+  const q=$('#q').value.toLowerCase(),g=$('#grid');
+  const list=L.filter(x=>!bans.has(x.sellerKey)&&(!game||x.game===game)&&(!q||(x.title+' '+x.spec).toLowerCase().includes(q)));
+  if(!list.length){g.innerHTML='<div class="empty"><b>Belum ada akun dijual</b>Lapak masih kosong. Jadilah penjual pertama di NightLoot.</div>';return}
+  g.innerHTML='';
+  list.forEach(x=>{
+    const b=document.createElement('button');b.className='card';const r=ratingOf(x.sellerKey);
+    b.innerHTML=`<div class="ph" style="${x.pics&&x.pics[0]?`background-image:url('/_blob/${esc(x.pics[0])}')`:''}">${x.pics&&x.pics[0]?'':esc(x.game)}<span class="tag ${esc(x.game)}">${esc(GN[x.game]||'')}</span></div><div class="cb"><b>${esc(x.title)}</b><span class="price">${rp(x.price)}</span><span class="dim"><span class="stars">${r.n?starStr(r.avg):'☆☆☆☆☆'}</span> ${r.n?r.avg.toFixed(1)+' ('+r.n+')':'Belum ada ulasan'}</span></div>`;
+    b.onclick=()=>detail(x);g.appendChild(b);
+  });
+}
+function detail(x){
+  cur=x;const r=ratingOf(x.sellerKey),pics=x.pics||[];const d=$('#det');
+  d.innerHTML=`<h2 style="font-size:20px;padding-right:30px">${esc(x.title)}</h2><div class="price" style="margin-top:6px">${rp(x.price)}</div><div class="dim">${esc(GN[x.game])} · <span class="stars">${r.n?starStr(r.avg):'☆☆☆☆☆'}</span> ${r.n?r.avg.toFixed(1)+' dari '+r.n+' ulasan':'Penjual belum punya ulasan'}</div>
+  <div class="main" id="mainPic">${pics.length?'':'<div style="display:grid;place-items:center;height:100%" class="dim">Penjual tidak melampirkan foto</div>'}</div><div class="th" id="ths"></div>
+  <div class="box"><b>Spesifikasi akun</b><div style="white-space:pre-wrap;margin-top:6px" id="specT"></div></div>
+  <div class="box"><b>Hubungi penjual</b><div class="note">Chat penjual untuk tanya detail dan arahan pembayaran.</div><p style="margin:10px 0 0"><a class="btn" id="wa" target="_blank" rel="noopener" style="display:inline-block;text-decoration:none">WhatsApp</a> <span id="ph" class="dim"></span></p></div>
+  <div class="box"><b>Ulasan penjual</b><div id="rvs"></div><label>Beri penilaian</label><div class="starin" id="si"></div><textarea id="rt" rows="2" maxlength="300" placeholder="Seberapa aman dan ramah penjual ini?"></textarea><p><button class="btn sm" id="rsub">Kirim ulasan</button></p></div>
+  <div class="box"><b>Ada indikasi penipuan?</b><div class="note">Laporan dicek admin. Penjual terbukti menipu akan di-ban dari NightLoot.</div><textarea id="rep" rows="2" maxlength="400" placeholder="Ceritakan kejadiannya"></textarea><p><button class="btn bad sm" id="rpBtn">Laporkan penjual</button></p></div>`;
+  $('#specT').textContent=x.spec||'-';$('#ph').textContent=x.phone;
+  const p=String(x.phone).replace(/\D/g,'').replace(/^0/,'62');$('#wa').href='https://wa.me/'+p;
+  const main=$('#mainPic'),ths=$('#ths');
+  pics.forEach((id,i)=>{const t=document.createElement('button');t.style.backgroundImage=`url('/_blob/${id}')`;t.setAttribute('aria-label','Foto '+(i+1));t.onclick=()=>{main.style.backgroundImage=`url('/_blob/${id}')`;[...ths.children].forEach(c=>c.classList.remove('on'));t.classList.add('on')};ths.appendChild(t);if(!i)t.click()});
+  let st=0;const si=$('#si');for(let i=1;i<=5;i++){const b=document.createElement('button');b.textContent='★';b.setAttribute('aria-label',i+' bintang');b.onclick=()=>{st=i;[...si.children].forEach((c,j)=>c.classList.toggle('on',j<i))};si.appendChild(b)}
+  const rv=$('#rvs');R.filter(z=>z.sellerKey===x.sellerKey).sort((a,b)=>b.ts-a.ts).slice(0,6).forEach(z=>{const e=document.createElement('div');e.className='rv';e.innerHTML='<span class="stars">'+starStr(z.stars)+'</span> ';const s=document.createElement('span');s.textContent=z.text||'';e.appendChild(s);rv.appendChild(e)});
+  if(!rv.children.length)rv.innerHTML='<div class="dim">Belum ada ulasan.</div>';
+  $('#rsub').onclick=async()=>{if(!db||!me)return toast('Masuk ke Claude dulu untuk memberi ulasan');if(!st)return toast('Pilih jumlah bintang dulu');
+    try{await db.collection('reviews').add({sellerKey:x.sellerKey,stars:st,text:$('#rt').value.trim(),by:me,ts:Date.now()});toast('Ulasan terkirim');$('#mDet').classList.remove('open')}catch(e){toast('Gagal mengirim ulasan')}};
+  $('#rpBtn').onclick=async()=>{const t=$('#rep').value.trim();if(!db||!me)return toast('Masuk ke Claude dulu untuk melapor');if(t.length<5)return toast('Jelaskan kejadiannya dulu');
+    try{await db.collection('reports').add({sellerKey:x.sellerKey,listing:x.title,text:t,by:me,ts:Date.now()});toast('Laporan terkirim ke admin');$('#mDet').classList.remove('open')}catch(e){toast('Gagal mengirim laporan')}};
+  open('#mDet');
+}
+async function submitSell(){
+  if(!db||!me)return toast('Masuk ke Claude dulu untuk berjualan');
+  const v=id=>$(id).value.trim(),email=v('#fMail'),phone=v('#fPhone'),price=Number(v('#fPrice')),title=v('#fTitle');
+  if(!title||!price||!/^\S+@\S+\.\S+$/.test(email)||phone.replace(/\D/g,'').length<9)return toast('Lengkapi judul, harga, email, dan nomor yang valid');
+  const sk=key(email);if(bans.has(sk))return toast('Email ini diblokir dari NightLoot');
+  const files=[...$('#fPics').files].slice(0,5);if(!files.length)return toast('Tambahkan minimal 1 foto');
+  if(!assets)return toast('Upload foto belum tersedia untuk akunmu');
+  const btn=$('#fSubmit');btn.disabled=true;btn.textContent='Mengunggah…';
+  try{const pics=[];for(const f of files){const a=await assets.upload(f);pics.push(a.id)}
+    await db.collection('listings').add({game:$('#fGame').value,title,price,spec:v('#fSpec'),email,phone,sellerKey:sk,pics,by:me,ts:Date.now()});
+    toast('Akun berhasil dipasang');$('#mSell').classList.remove('open');['#fTitle','#fPrice','#fSpec','#fMail','#fPhone','#fPics'].forEach(i=>$(i).value='');
+  }catch(e){toast('Gagal memasang akun. Coba lagi')}
+  btn.disabled=false;btn.textContent='Pasang akun';
+}
+function renderAdm(){
+  const a=$('#adm');a.innerHTML='';
+  if(!R2.length){a.innerHTML='<p class="dim">Belum ada laporan.</p>';return}
+  R2.sort((x,y)=>y.ts-x.ts).forEach(r=>{const b=document.createElement('div');b.className='box';
+    const banned=bans.has(r.sellerKey);
+    b.innerHTML=`<b></b><div class="dim"></div><p></p>`;
+    b.children[0].textContent=r.listing;b.children[1].textContent='ID penjual: '+r.sellerKey;b.children[2].textContent=r.text;
+    const bt=document.createElement('button');bt.className='btn bad sm';bt.textContent=banned?'Sudah di-ban':'Ban penjual';bt.disabled=banned;
+    bt.onclick=async()=>{try{await db.doc('bans/'+r.sellerKey).set({ts:Date.now()});toast('Penjual di-ban')}catch(e){toast('Gagal ban')}};
+    b.appendChild(bt);a.appendChild(b)})
+}
+let R2=[];
+document.querySelectorAll('.chip').forEach(c=>c.onclick=()=>{document.querySelectorAll('.chip').forEach(x=>x.classList.remove('on'));c.classList.add('on');game=c.dataset.g;render()});
+$('#q').oninput=render;
+$('#sellBtn').onclick=$('#sellBtn2').onclick=()=>open('#mSell');
+$('#fSubmit').onclick=submitSell;
+$('#adminBtn').onclick=()=>{renderAdm();open('#mAdm')};
+render();
+(async()=>{
+  try{
+    const u=await claude.use('user');db=await claude.use('db');assets=await claude.use('assets');
+    if(u){me=await u.id();owner=await u.isOwner()}
+    if(!db){$('#grid').innerHTML='<div class="empty"><b>Belum bisa terhubung</b>Buka halaman ini lewat akun Claude untuk memakai marketplace.</div>';return}
+    const t=setTimeout(render,10000);
+    db.collection('listings').orderBy('ts','desc').onSnapshot(s=>{clearTimeout(t);L=s.docs.map(d=>({id:d.id,...d.data()}));render()},()=>render());
+    db.collection('reviews').onSnapshot(s=>{R=s.docs.map(d=>d.data());render()});
+    db.collection('bans').onSnapshot(s=>{bans=new Set(s.docs.map(d=>d.id));render();if(owner)renderAdm()});
+    if(owner){$('#adminBtn').hidden=false;db.collection('reports').onSnapshot(s=>{R2=s.docs.map(d=>d.data());renderAdm()})}
+  }catch(e){render()}
+})();
+</script>
+</body>
+</html>
